@@ -1,0 +1,402 @@
+/* Fontsss */
+@font-face{
+    font-family: 'Space Mono';
+    src: url("space-mono.ttf");
+}
+
+/* Colors */
+.light-green {
+    background-color: #3a530a;
+}
+
+.yellow{
+    background-color: #ebad1d;
+}
+
+.magenta{
+    background-color: #bc1d3e;
+}
+
+.cream{
+    background-color:#e8d4ab;
+}
+
+.orange{
+    background-color: #c57217;
+}
+
+.dark-green{
+    background-color: #282f08;
+}
+
+/*Body*/
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Space Mono';
+    background-color: #e8d4ab;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    /* para mag overlay upto footer */
+    top: 0;
+    position: sticky;
+    z-index: 50;
+}
+
+.header{
+    border-radius: 40px;
+    border: solid 2px #c57217;
+}
+
+
+#logo img{
+    height: 90px;
+}
+
+nav a{
+    text-decoration: none;
+    display: inline-block;
+    padding: 15px;
+    color: #ebad1d;
+}
+
+nav a:hover{
+    text-decoration: underline dotted 5px;
+    font-weight: bolder;
+}
+
+#more img{
+    height: 50px;
+}
+
+/* Container */
+.container{
+    margin: 20px;
+    border-radius: 50px;
+    padding: 20px;
+}
+
+
+/* Headline */
+.headline{
+    display: flex;
+    align-items: center;
+    color: #ebad1d;
+}
+
+.headline img, .headline-details{
+    margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+
+.headline img{
+    border: solid #c57217;
+    height: 400px;
+    width: 50%;
+}
+
+.headline-details{
+    color: #e8d4ab;
+    text-align: center;
+    padding: 20px;
+}
+
+.button{
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    color: #e8d4ab;
+    padding: 20px;
+    border: solid #e8d4ab;
+    border-radius: 35px;
+    cursor: pointer;
+}
+
+.button:hover{
+    color: #ebad1d;
+    border: solid #ebad1d;
+    font-weight: bolder;
+}
+
+.headline a:hover{
+    font-weight: bold;
+    color: #ebad1d;
+}
+
+/*-------------------------------------FIRST PAGEEE-------------------------------------*/
+/* Choices */
+.container h1{
+    color: #ebad1d;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.container h2{
+    color: #c57217; 
+    text-transform: uppercase;
+}
+
+.choices-box{
+    display: flex;
+}
+
+.checkbox{
+    color:#c57217;
+    margin-right: 20px;
+    border: dotted #c57217;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+.checkbox label{
+    padding-right: 5px;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 11px;
+    background-color: #282f08;
+    accent-color: #e8d4ab;
+    border: solid 2px #c57217;
+    cursor: pointer;
+}
+
+.checkbox:has([type="checkbox"]:checked) {
+    font-weight: bold;
+    background-color: #bc1d3e;
+    border: solid #e8d4ab;
+    color: #e8d4ab;
+}
+
+/* Results */
+.results-box{
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dishes{
+    background-color: #e8d4ab;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border: solid #c57217;
+    border-radius: 20px;
+    margin: 10px
+}
+
+.dishes img{
+    width: 250px;
+    height: 200px;
+    border: solid  #c57217;
+    border-radius: 20px;
+}
+
+/* Subscribe */
+.subscribe{
+    text-align: center;
+}
+
+.subscribe p{
+    color: #ebad1d;
+}
+
+/* FOOTER */
+
+/* UPPER FOOTER */
+.upper-footer{
+    padding: 20px;
+    background-color: #3a530a;
+    display: flex;
+}
+
+#logo-footer img{
+    width: 500px;
+}
+
+#logo-footer h1{
+    font-size: 25px;
+    color: #ebad1d;
+}
+
+#links{
+    text-align: center;
+    flex: 1;
+}
+
+#links h2, #socials h2{
+    font-size: 30px;
+    color: #ebad1d;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#links a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #ebad1d;
+}
+
+#links a:hover{
+    text-decoration: underline dotted 5px;
+    font-weight: bolder;
+}
+
+a{
+    text-decoration: none;
+}
+
+a img{
+    width: 40px;
+}
+
+/*lower footer*/
+.lower-footer{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: bold;
+}
+
+/* OVERLAY */
+.overlay{
+    display: none;
+    background-color: #bc1d3d5d;
+    z-index: 100;
+    /* para macover ung background */
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    bottom: 0px;
+    position: fixed;
+}
+
+.overlay:target{
+    display: block;
+}
+
+body:has(.overlay:target){
+    overflow: hidden;
+}
+
+.dish{
+    background-color: #e8d4ab;
+    text-align: center;
+    justify-content: center;
+    width: 10in;
+    margin: 1.15in auto;
+    padding: 20px;
+    border: solid #c57217;
+    border-radius: 20px;
+    overflow-y: scroll;
+    max-height: 650px;  
+}
+
+.dish-box{
+    display: flex;
+}
+
+.dish video{
+    border: solid 2px #c57217;
+    width: 500px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+.dish audio{
+    width: 400px;
+    border: solid 2px #c57217;
+    border-radius: 35px;
+}
+
+.dish1-1{
+    text-align: center;
+    flex: 1;
+    margin-left: 10px;
+}
+
+.dish1-2{
+    text-align: center;
+    margin-left: 20px;
+}
+
+.dish1-2 h1{
+    text-transform: uppercase;
+    text-align: center;
+    color: #282f08;
+}
+
+table{
+    margin: 0 auto;
+}
+
+table, th, td{
+    border: solid 5px #c57217;
+    border-collapse: collapse;
+    font-size: 20px;
+    text-align: center;
+}
+
+th, td{
+    padding: 5px;
+}
+
+table th{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+.dish1-3{
+    list-style-position: inside;
+    text-align: center;
+}
+
+.dish1-3 h2{
+    text-transform: uppercase;
+}
+
+.dish1-3 ol{
+    font-size: 20px;
+    text-align: left;
+}
+
+/* One Category */
+main:has(#fried:checked):not(:has(#saucy:checked, #soup:checked)) .dishes:not(.fried){
+    display: none;
+}
+
+main:has(#soup:checked):not(:has(#saucy:checked, #fried:checked)) .dishes:not(.soup){
+    display: none;
+}
+
+main:has(#saucy:checked):not(:has(#fried:checked, #soup:checked)) .dishes:not(.saucy){
+    display: none;
+}
+
+/* Two Categoryies */
+main:has(#fried:checked, #soup:checked):not(:has(#saucy:checked)) .dishes:not(.fried, .soup){
+    display: none;
+}
+
+main:has(#fried:checked, #saucy:checked):not(:has(#soup:checked)) .dishes:not(.fried, .saucy){
+    display: none;
+}
+
+main:has(#soup:checked, #saucy:checked):not(:has(#fried:checked)) .dishes:not(.soup, .saucy){
+    display: none;
+}
+
+/* Three Categories */
+main:has(#fried:checked, #soup:checked, #saucy:checked) .dishes:not(.fried, .soup, .saucy){
+    display: none;
+}

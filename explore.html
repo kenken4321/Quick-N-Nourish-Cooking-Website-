@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Explore | Quick N' Nourish</title>
+        <meta name = "quick n nourish" content = "quick n nourish">
+        <meta charset="UTF-8">
+        <link rel = "stylesheet" href="style.css">
+        <style>
+            /* EXPLORE PAGE */
+            .explore p, .explore ol, .explore h3, .explore th, .explore td{
+                color: #ebad1d;
+            }
+            .blog{
+                border-top: dotted #C57217 5px;
+                display: flex;
+                padding: 20px;
+            }
+
+            .blog img{
+                width: 800px;
+                height: 450px;
+                border: solid #c57217;            
+                border-radius: 20px;
+            }
+
+            .blog p{
+                margin: 10px;
+            }
+
+            /* Blog#1 */
+
+            #blog1 img, #blog2 img, #blog3 img{
+                margin: 10px;
+            }
+
+            /* Blog#2 */
+            table{
+                text-align: center;
+                width: 500px;
+                height: 300px;
+                flex: 1;
+            }
+
+            table, th, td{
+                border: solid 5px #C57217;
+                border-collapse: collapse;
+            }
+
+            #procedures{
+                margin-left: 40px;
+                flex: 1;
+            }
+
+            li{
+                padding: 3px;
+            }
+
+            .blog2-2{
+                display: flex;
+                margin-bottom: 20px;
+            }
+
+            .blog2-2 img{
+                width: 400px;
+                min-width: 400px;
+                height: 250px;
+                border: solid #c57217;            
+                border-radius: 20px;
+            }
+
+            .blog2-3{
+                margin-left: 20px;
+            }
+
+            .blog2-3 h3{
+                font-size: 30px;
+            }
+
+            .blog2-3 p{
+                font-size: 20px;
+            }
+
+            /* Blog#3 */
+            summary{
+                font-size: 20px;
+            }
+
+            details{
+                font-weight: bold;
+                color: #ebad1d;
+                background-color: #3a530a;
+                cursor: pointer;
+                margin: 20px;
+                padding: 20px;
+                border-radius: 30px;
+            }
+
+            details h1{
+                text-align: center;
+                border: solid #C57217;
+            }
+
+            details p {
+                font-size: 20px;
+            }
+
+            .myth{
+                background-color: red;
+            }
+
+            .fact{
+                background-color: blue;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!--Header-->
+        <header>
+            <div class = "light-green header container" id = "logo">
+                <img src = "photos/logo.png" alt = "logo">
+            </div>
+            <nav class = "light-green header container">
+                <a href = "index.html">What Should I eat?</a>
+                <a href = "explore.html">Explore</a>
+                <a href = "collections.html">Collections</a>
+                <a href = "subscribe.html">Subscribe</a>
+            </nav>
+        </header>
+
+<!--Main Part-->
+        <main>
+            <section class = "headline container">
+                <img src = "photos/xmas.avif" alt = "image of a christmas celebration">
+                <div class = "headline-details light-green">
+                    <h1>It's Holiday Timeeeeeeeeeee!</h1>
+                    <p>What time it is? <span style = "color: rgb(172, 1, 1); font-weight: bold;">Its Christmas season!</span> This Christmas, we are bringing you something special! Celebrate the most wonderful time of the year with a brand-new collection of festive Filipino dishes, delicious holiday favorites, and interesting food facts worth discovering. From traditional Christmas classics to sweet treats shared with family and friends, there's something for everyone to enjoy. Take a look at our Christmas Special Collections, featuring a fresh selection of dishes, helpful information, and holiday-inspired discoveries. Explore the flavors, learn something new, and bring a little extra warmth to your holiday table!</p>
+                    <a href = "collections.html" class = "magenta button">View More</a>
+                </div>
+            </section>
+
+            <section class = "dark-green explore container">
+                <h1 style="font-size: 0.5in;">explore</h1>
+                <h2>DISH OF THE WEEK: "Pork Steak"</h2>
+                <h3>Author: Aron Nituda</h3>
+                <h3>Date: December 13, 2026</h3>
+
+                <div class = "blog" id = "blog1">
+                    <img src = "SAUCY/PORK STEAK/PORK STEAK_IMG.jpg" alt = "image of a pork steak">
+                    <p style = "font-size: 25px;">Pork Steak is a popular Filipino-style dish inspired by the classic Bistek Tagalog, traditionally made with beef but adapted using pork as a more affordable and accessible alternative. It features tender slices of pork marinated in a flavorful combination of soy sauce, calamansi juice, garlic, and black pepper, then simmered until the meat absorbs the rich and savory sauce. What makes this dish special is the balance of salty, slightly tangy, and mildly sweet flavors, complemented by the natural sweetness and aroma of sautéed onion rings.</p>
+                </div>
+
+                <div class = "blog">
+                    <table>
+                        <tr>
+                            <th colspan = "2">INGREDIENTS</th>
+                        </tr>
+                        <tr>
+                            <td>pork chop</td>
+                            <td>soy & oyster sauce</td>
+                        </tr>
+                        <tr>
+                            <td>calamansi juice</td>
+                            <td>ground pepper</td>
+                        </tr>
+                        <tr>
+                            <td>onion rings</td>
+                            <td>sugar (optional)</td>
+                        </tr>     
+                        <tr>
+                            <td colspan="2">cooking oil</td>
+                        </tr>
+                    </table>
+
+                    <div id = "procedures">
+                        <h3>PROCEDURES</h3>
+                        <ol>
+                            <li>Prepare the marinade. Combine soy sauce, calamansi juice, minced garlic, and black pepper in a bowl.</li>
+                            <li>Marinate the pork. Add the pork slices and let them absorb the mixture for at least 15–30 minutes.</li>
+                            <li>Sauté the onions. Heat oil in a pan and cook the onion rings until slightly soft. Set aside.</li>
+                            <li>Brown the pork. Using the same pan, sear the marinated pork slices on both sides.</li>
+                            <li>Simmer. Pour in the remaining marinade and water. Cover and cook over low to medium heat until the pork becomes tender.</li>
+                            <li>Add the onions. Return the sautéed onions to the pan and simmer for another 2–3 minutes.</li>
+                            <li>Serve. Transfer to a serving plate and enjoy with warm steamed rice.</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <section class = "dark-green explore container">
+                <h2>5 INGREDIENTS STUDENTS SHOULD HAVE</h2>
+                <h3>Author: Aron Nituda</h3>
+                <h3>Date: December 8, 2026</h3>
+
+                <div class = "blog" id = "blog2">
+                    <div id = "blog2-1">
+                        <p style = "font-size: 25px;">Cooking doesn't have to be expensive or complicated. With just a few basic ingredients in your kitchen, you can prepare different meals without spending too much time or money. These five essentials are affordable, versatile, and useful for students who want to prepare quick, satisfying, and homemade dishes.</p>
+
+                        <ol style = "font-size: 20px;">
+                            <li>Eggs</li>
+                            <li>Garlic</li>
+                            <li>Onions</li>
+                            <li>Soy sauce</li>
+                            <li>cooking oil</li>
+                        </ol>
+                    </div>
+                    <img src = "photos/ESSENTIAL INGREDIENTS_IMG.jfif" alt = "image of a essential ingredients">
+                </div>
+
+                <div class = "blog2-2">
+                    <img src = "photos/EGGS_IMG.jfif" alt = "image of an eggs">
+                    <div class = "blog2-3">
+                        <h3>1. Eggs </h3>
+                        <p>Eggs are one of the most versatile ingredients you can have in your kitchen. They can be boiled, fried, scrambled, or added to soups and other dishes. They're also a convenient source of protein, making them a great option for students.
+                            <br>Why is it important? Eggs are affordable, easy to prepare, and can turn into a complete meal when paired with rice or vegetables.</p>
+                    </div>
+                </div>
+
+                <div class = "blog2-2">
+                    <img src = "photos/GARLIC_IMG.jfif" alt = "image of a garlic">
+                    <div class = "blog2-3">
+                        <h3>2. Garlic</h3>
+                        <p>Garlic is a common ingredient in Filipino cooking that adds a distinct aroma and savory flavor to food. It is often used when sautéing meat, vegetables, and other ingredients.
+                            Why is it important? A small amount of garlic can greatly improve the flavor of a dish without requiring expensive seasonings..</p>
+                    </div>
+                </div>
+
+                <div class = "blog2-2">
+                    <img src = "photos/ONIONS_IMG.jpg" alt = "image of an onions">
+                    <div class = "blog2-3">
+                        <h3>3. Onions</h3>
+                        <p>Onions provide a natural sweetness and depth of flavor to different dishes. They are commonly used in soups, stir-fries, fried dishes, and sauces.
+                        Why is it important? Onions help build the basic flavor of many Filipino dishes and can also be used as a main ingredient..</p>
+                    </div>
+                </div>
+
+                <div class = "blog2-2">
+                    <img src = "photos/SOY SAUCE.jpg" alt = "image of a soy sauce">
+                    <div class = "blog2-3">
+                        <h3>4. Soy Sauce</h3>
+                        <p>Soy sauce is a popular seasoning used to add saltiness, color, and umami to food. It is commonly used in adobo, pork steak, fried rice, and marinades.
+                        Why is it important? It is a convenient seasoning that can enhance the flavor of food without requiring several different condiments.</p>
+                    </div>
+                </div>
+
+                <div class = "blog2-2">
+                    <img src = "photos/COOKING OIL_IMG.jfif" alt = "image of an cooking oil">
+                    <div class = "blog2-3">
+                        <h3>5. Cooking oil</h3>
+                        <p>Cooking oil is used in various cooking methods, especially frying and sautéing. It helps transfer heat to food and prevents ingredients from sticking to the pan when used appropriately.
+                        Why is it important? It is a basic kitchen necessity that allows students to prepare different dishes using simple cooking techniques..</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class = "dark-green explore container">
+                <h2>MYTH OR FACT</h2>
+                <h3>Author: Aron Nituda</h3>
+                <h3>Date: December 8, 2026</h3>
+
+                <div class = "blog" id = "blog3">
+                    <img src = "photos/MYTHVSFACT_IMG.webp" alt = "image of a myth or fact">
+                    <p style = "font-size: 25px;">There are many cooking tips and beliefs that we hear from family members, friends, and even social media. But are all of them actually true? In this section, let's explore some common cooking myths and discover the facts behind them. Knowing the difference can help you cook smarter, save time, and prepare food safely.</p>
+                </div>
+
+                <details>
+                    <summary>Searing meat locks in its juices.</summary>
+                    <h1 class = "myth">MYTH</h1>
+                    <p>Searing meat does not actually seal its juices inside. Its main purpose is to create a browned surface that develops a richer and more flavorful taste. Meat still loses moisture during cooking, whether it is seared before or after being cooked.</p>
+                </details>
+                <details>
+                    <summary>Adding vinegar to adobo and letting it boil before stirring helps preserve its distinct flavor.</summary>
+                    <h1 class = "fact">FACT</h1>
+                    <p>In traditional Filipino adobo preparation, vinegar is commonly added to the meat and allowed to boil briefly before stirring. This helps cook off some of the sharp aroma of the vinegar and allows its acidity to blend with the other ingredients. However, not every adobo recipe requires this technique.</p>
+                </details>
+                <details>
+                    <summary>Microwaved food can have cold spots even when the outside feels hot.</summary>
+                    <h1 class = "fact">FACT</h1>
+                    <p>Microwave ovens do not always heat food evenly. The outside or certain portions may become hot while other areas remain cold. These cold spots can allow harmful microorganisms to survive if the food is not heated thoroughly.</p>
+                </details>
+                <details>
+                    <summary>Putting salt on top of a rice cooker cover helps cook rice faster.</summary>
+                    <h1 class = "myth">MYTH</h1>
+                    <p>Some people believe that sprinkling salt on the outside or top of a rice cooker lid helps the rice cook faster or prevents it from becoming soggy. However, there is no scientific evidence that placing salt on the rice cooker's cover affects its cooking temperature or speeds up the cooking process.</p>
+                </details>
+                <details>
+                    <summary>Leftover food is safe as long as it smells and looks okay.</summary>
+                    <h1 class = "myth">MYTH</h1>
+                    <p>Harmful bacteria can grow in food without causing noticeable changes in its smell, taste, or appearance. Perishable food should be refrigerated within two hours of cooking, or within one hour when exposed to temperatures above 32°C.</p>
+                </details>
+            </section>
+
+            <section class = "light-green subscribe container">
+                <h1 style="font-size: 0.5in;">want to know more?</h1>
+                <p style = "font-size: 20px;">Want to discover even more delicious dishes? Don't miss out on the latest additions, exciting food collections, and exclusive updates coming to our website! Subscribe now and stay connected with Quick N' Nourish to explore new recipes, discover exciting flavors, and get fresh food inspiration delivered straight to you. There's always something new cooking, so make sure you don't miss a thing!</p>
+                <a href = "subscribe.html" class = "magenta button">SUBSCRIBE</a>
+            </section>
+        </main>
+
+        <!--Footer-->
+        <footer>
+            <section class = "upper-footer">
+                <div id = "logo-footer">
+                    <img src = "photos/logo.png" alt = "logo of quick n nourish">
+                    <h1>"Your time is limited. Your nutrition shouldn't be."</h1>
+                </div>
+
+                <div id = "links">
+                    <h2>links</h2>
+                    <a href = "index.html">What Should I eat?</a>
+                    <a href = "explore.html">Explore</a>
+                    <a href = "collections.html">Collections</a>
+                    <a href = "subscribe.html">Subscribe</a>
+                </div>
+                
+                <div id = "socials">
+                    <h2>socials</h2>
+                    <a href = "https://www.facebook.com/" target="_blank">
+                        <img src = "photos/facebook.svg" alt = "facebook">
+                    </a>
+                    <a href = "https://www.instagram.com/" target="_blank">
+                        <img src = "photos/instagram.svg" alt = "instagram">
+                    </a>
+                    <a href = "https://www.youtube.com/" target="_blank">
+                        <img src = "photos/youtube.svg" alt = "youtube">
+                    </a>
+                    <a href = "mailto:quicknnourish@gmail.com">
+                        <img src = "photos/gmail.svg" alt = "email">
+                    </a>
+                    <a href = "tel:0123456789">
+                        <img src = "photos/viber.svg" alt = "phone number">
+                    </a>
+                </div>
+            </section>
+
+            <section class = "orange lower-footer">
+                <p>&copy; Quick 'n Nourish 2026.</p>
+                <p>All Rights Reserved.</p>
+            </section>
+        </footer>
+    </body>
+</html>

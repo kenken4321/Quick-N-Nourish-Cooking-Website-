@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Subscribe | Quick N' Nourish</title>
+        <meta name="quick n nourish" content="quick n nourish">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+            .line, .line-v2 {
+                border-top: dotted #C57217 5px;
+                margin-top: 30px;
+            }
+
+            .subscribe-box {
+                display: flex;
+                margin: 3px;
+                align-items: center;
+            }
+
+            .subscribe-box-v2 {
+                display: block;
+                flex: 2;
+            }
+
+            .subscribe-box-v3 {
+                display: flex;
+                flex: 3;
+            }
+
+            .line p {
+                text-align: center;
+                color: yellow;
+            }
+
+            span {
+                font-weight: bold;
+            }
+
+            .line-v2 {
+                display: flex;
+            }
+
+            #subscribe-button {
+                text-align: center;
+            }
+
+            .main-subscribe label {
+                margin-left: 10px;
+                color: yellow;
+            }
+
+            input[type="text"], [type="number"], [type="email"], [type="tel"],
+            [type="datetime-local"], [type="date"],
+            select, option, textarea {
+                margin-left: 10px;
+                width: 3in;
+                height: 30px;
+                border: solid #C57217;
+                background-color: #e8d4ab;
+                border-radius: 20px;
+                padding-left: 10px;
+                padding-right: 10px;
+                margin-bottom: 10px;
+            }
+
+            input[type=radio]{
+                cursor: pointer;
+            }
+
+            #textarea{
+                flex: 2;
+            }
+
+            textarea {
+                height: 1.5in;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <!-- Header -->
+        <header>
+            <div class="light-green header container" id="logo">
+                <img src="photos/logo.png" alt="logo">
+            </div>
+
+            <nav class="light-green header container">
+                <a href="index.html">What Should I eat?</a>
+                <a href="explore.html">Explore</a>
+                <a href="collections.html">Collections</a>
+                <a href="subscribe.html">Subscribe</a>
+            </nav>
+        </header>
+
+        <!-- Main Part -->
+        <main>
+            <section class = "headline container">
+                <img src = "photos/xmas.avif" alt = "image of a christmas celebration">
+                <div class = "headline-details light-green">
+                <h1>It's Holiday Timeeeeeeeeeee!</h1>
+                <p>What time it is? <span style = "color: rgb(172, 1, 1); font-weight: bold;">Its Christmas season!</span> This Christmas, we are bringing you something special! Celebrate the most wonderful time of the year with a brand-new collection of festive Filipino dishes, delicious holiday favorites, and interesting food facts worth discovering. From traditional Christmas classics to sweet treats shared with family and friends, there's something for everyone to enjoy. Take a look at our Christmas Special Collections, featuring a fresh selection of dishes, helpful information, and holiday-inspired discoveries. Explore the flavors, learn something new, and bring a little extra warmth to your holiday table!</p>
+                <a href = "collections.html" class = "magenta button">View More</a>
+                </div>
+            </section>
+
+            <section class="dark-green main-subscribe container">
+                <h1>SUBSCRIBE NOW!</h1>
+
+                <form>
+                    <!-- FIRST SECTION -->
+                    <div class="line">
+                        <h2>Personal Information</h2>
+
+                        <div class="subscribe-box">
+                            <label for="full-name">Name: </label>
+                            <input type="text" id="full-name" name="full-name" placeholder="Enter your name here">
+
+                            <label for="age">Age: </label>
+                            <input type="number" id="age" name="age" placeholder="Enter your age here">
+                        </div>
+
+                        <h2>Contact Information</h2>
+
+                        <div class="subscribe-box">
+                            <label for="full-email">Email: </label>
+                            <input type="email" id="full-email" name="full-email" placeholder="Enter your email here">
+
+                            <label for="contact-no">Contact Number: </label>
+                            <input type="tel" id="contact-no" name="contact-no" placeholder="Enter your contact number here">
+
+                            <label for="date-notified">Date Notified: </label>
+                            <input type="datetime-local" id="date-notified" name="date-notified">
+                        </div>
+                    </div>
+
+                    <!-- SECOND SECTION -->
+                    <div class="line-v2">
+                        <div class="subscribe-box-v2">
+                            <h2>Topic of Interest</h2>
+
+                            <div>
+                                <input type="checkbox" id="new-categories" name="new-categories">
+                                <label for="new-categories">New Catgories</label>
+                            </div>
+
+                            <div>
+                                <input type="checkbox" id="dish-week" name="dish-week">
+                                <label for="dish-week">Dish of the Week</label>
+                            </div>
+
+                            <div>
+                                <input type="checkbox" id="trivia" name="trivia">
+                                <label for="trivia">Trivia</label>
+                            </div>
+
+                            <div>
+                                <input type="checkbox" id="myth-fact" name="myth-fact">
+                                <label for="myth-fact">Myth or Fact</label>
+                            </div>
+
+                            <div>
+                                <input type="checkbox" id="new-collection" name="new-collection">
+                                <label for="new-collection">New Food Collection</label>
+                            </div>
+                        </div>
+
+                        <div class="subscribe-box-v2">
+                            <h2>Preffered Frequency: </h2>
+
+                            <select id="frequency" name = "frequency">
+                                <option value="daily" selected>Daily</option>
+                                <option value="weekly">Weekly</option>
+                                <option value="bi-monthly">Bimonthly</option>
+                                <option value="monthly">Monthly</option>
+                            </select>
+
+                            <h2>Would you like to recieve early access to offers and content?</h2>
+
+                            <input type="radio" id="yes-subscribe" name="option" value="yes">
+                            <label for = "yes-subscribe">Yes</label>
+
+                            <input type="radio" id="no-subscribe" name="option" value="no">
+                            <label for = "no-subscribe">No</label>
+                        </div>
+                    </div>
+
+                    <!-- THIRD SECTION -->
+                    <div class="line">
+                        <p>By signing this form. I confirm that the information provided is accurate and agree to receive email communications from <span>Quick n' Nourish</span>, including newsletters, updates, and promotions. I understand I can unsubscribe at any time via the unsubscribe link in any email.</p>
+                        <br>
+
+                        <div class="subscribe-box-v3">
+                            <div class="subscribe-box-v2">
+                                <div>
+                                    <label for="signature">Signature (Full Name): </label>
+                                    <input type="text" id="signature" name="signature" placeholder="Enter your signature here">
+                                </div>
+
+                                <div>
+                                    <label for="date-signed">Date signed:</label>
+                                    <input type="date" id="date-signed" name="date-signed">
+                                </div>
+                            </div>
+
+                            <div class="subscribe-box-v3" id = "textarea">
+                                <label for="comments">Comments/Questions (Optional):</label>
+                                <textarea id="comments" name = "comments" placeholder="Enter your comments here..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="subscribe-button">
+                        <button type="submit" class="magenta button">Subscribe Now!</button>
+                        <button type="reset" class="magenta button">Reset</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <section class="upper-footer">
+                <div id="logo-footer">
+                    <img src="photos/logo.png" alt = "logo of quick n nourish">
+                    <h1>"Your time is limited. Your nutrition shouldn't be."</h1>
+                </div>
+
+                <div id="links">
+                    <h2>links</h2>
+                    <a href="index.html">What Should I eat?</a>
+                    <a href="explore.html">Explore</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="subscribe.html">Subscribe</a>
+                </div>
+
+                <div id = "socials">
+                    <h2>socials</h2>
+                    <a href = "https://www.facebook.com/" target="_blank">
+                        <img src = "photos/facebook.svg" alt = "facebook">
+                    </a>
+                    <a href = "https://www.instagram.com/" target="_blank">
+                        <img src = "photos/instagram.svg" alt = "instagram">
+                    </a>
+                    <a href = "https://www.youtube.com/" target="_blank">
+                        <img src = "photos/youtube.svg" alt = "youtube">
+                    </a>
+                    <a href = "mailto:quicknnourish@gmail.com">
+                        <img src = "photos/gmail.svg" alt = "email">
+                    </a>
+                    <a href = "tel:0123456789">
+                        <img src = "photos/viber.svg" alt = "phone number">
+                    </a>
+                </div>
+            </section>
+
+            <section class="orange lower-footer">
+                <p>&copy; Quick 'n Nourish 2026.</p>
+                <p>All Rights Reserved.</p>
+            </section>
+        </footer>
+    </body>
+</html>
